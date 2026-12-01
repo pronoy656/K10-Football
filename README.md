@@ -1,6 +1,6 @@
 # K10 Football — AI-Powered Football Network
 
-![K10 Football Player Dashboard](docs/screenshots/player-dashboard.jpg)
+![K10 Football — Football Club & Player Management Platform](docs/screenshots/cover.jpg)
 
 K10 Football is a validated football network that connects **players, coaches, clubs, agents, and academies** through verified achievements and AI-powered matching. Every role gets its own dashboard, analytics, and tools — built with a modern, high-performance frontend stack.
 
@@ -12,7 +12,8 @@ K10 Football is a validated football network that connects **players, coaches, c
 
 ### ⚽ Player Dashboard
 
-![Player Dashboard](docs/screenshots/player-dashboard.jpg)
+<p><img src="docs/screenshots/player-dashboard.jpg" width="49%" /> <img src="docs/screenshots/player-analytics.jpg" width="49%" /></p>
+<p><img src="docs/screenshots/player-game-reports.jpg" width="49%" /> <img src="docs/screenshots/player-my-cv.jpg" width="49%" /></p>
 
 - Profile header with rating, tier, current club, and contract info
 - Performance analytics: skill radar (Vision, Strength, Pace, Passing, Shooting, Dribbling) plus pass/shot/dribble accuracy
@@ -22,7 +23,8 @@ K10 Football is a validated football network that connects **players, coaches, c
 
 ### 🧑‍🏫 Coach Dashboard
 
-![Coach Dashboard](docs/screenshots/coach-dashboard.jpg)
+<p><img src="docs/screenshots/coach-dashboard.jpg" width="49%" /> <img src="docs/screenshots/coach-analytics.jpg" width="49%" /></p>
+<p><img src="docs/screenshots/coach-gallery.jpg" width="49%" /> <img src="docs/screenshots/coach-my-cv.jpg" width="49%" /></p>
 
 - Individual Coach / Club Coach mode toggle
 - Coach profile analysis radar (Tactics, Leadership, Communication, Adaptability, Discipline, Development)
@@ -32,7 +34,8 @@ K10 Football is a validated football network that connects **players, coaches, c
 
 ### 🏟️ Club Dashboard
 
-![Club Dashboard](docs/screenshots/club-dashboard.jpg)
+<p><img src="docs/screenshots/club-dashboard.jpg" width="49%" /> <img src="docs/screenshots/club-scouting-board.jpg" width="49%" /></p>
+<p><img src="docs/screenshots/club-cvs-library.jpg" width="49%" /> <img src="docs/screenshots/club-analytics.jpg" width="49%" /></p>
 
 - Club overview with stat cards: players, coaches, liked CVs, profile shares
 - Analytics: players & coaches monitored over time, position interest distribution
@@ -42,7 +45,8 @@ K10 Football is a validated football network that connects **players, coaches, c
 
 ### 🛡️ Admin Dashboard
 
-![Admin Dashboard](docs/screenshots/admin-dashboard.jpg)
+<p><img src="docs/screenshots/admin-dashboard.jpg" width="49%" /> <img src="docs/screenshots/admin-players.jpg" width="49%" /></p>
+<p><img src="docs/screenshots/admin-approvals.jpg" width="49%" /> <img src="docs/screenshots/admin-payments.jpg" width="49%" /></p>
 
 - Platform overview: total users, monthly revenue, pending verifications, active subscriptions
 - User management for players, coaches, academies, agents, and clubs
