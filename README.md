@@ -63,6 +63,16 @@ K10 Football is the world's first validated football network, designed to connec
 - `src/assets/`: Local assets (Styles, Images).
 - `public/`: Static assets (Icons, Favicons).
 
+## 🙋 My Contribution
+
+**Pronoy Pal** ([@pronoy656](https://github.com/pronoy656)) — Frontend Developer.
+Built the role-based dashboards for every role (Player, Coach, Club, Agent, Academy, Admin)
+and handled the frontend–backend REST API integration, including JWT authentication and
+role-based access control.
+
+> This is a team project. Original repository: https://github.com/mohammad-anar/ddi-frontend
+> Live site: https://k10-eta.vercel.app/
+
 ## 🚀 Deployment
 
 The project is optimized for deployment on [Vercel](https://vercel.com/):
