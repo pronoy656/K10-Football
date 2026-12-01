@@ -64,15 +64,22 @@ K10 Football is a validated football network that connects **players, coaches, c
 
 ## 🛠️ Tech Stack
 
-- **Framework:** [Next.js 16](https://nextjs.org/) (App Router)
-- **Language:** [TypeScript](https://www.typescriptlang.org/)
-- **Styling:** [Tailwind CSS 4](https://tailwindcss.com/)
-- **UI Components:** [Radix UI](https://www.radix-ui.com/) & [Lucide React](https://lucide.dev/)
-- **State & Forms:** [React Hook Form](https://react-hook-form.com/) & [Zod](https://zod.dev/)
-- **Data Visualization:** [Recharts](https://recharts.org/)
-- **Tables:** [TanStack Table](https://tanstack.com/table/v8)
-- **Drag & Drop:** [@dnd-kit](https://dndkit.com/)
-- **Animations:** `react-fast-marquee`, `tw-animate-css`
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+
+| Category | Technologies |
+| --- | --- |
+| **Framework** | [Next.js 16](https://nextjs.org/) (App Router), React 19 |
+| **Language** | [TypeScript](https://www.typescriptlang.org/) |
+| **Styling & UI** | [Tailwind CSS 4](https://tailwindcss.com/), [Radix UI](https://www.radix-ui.com/), [Lucide React](https://lucide.dev/) |
+| **State & Data** | Redux Toolkit, RTK Query, [TanStack Table](https://tanstack.com/table/v8) |
+| **Forms & Validation** | [React Hook Form](https://react-hook-form.com/), [Zod](https://zod.dev/) |
+| **Charts & Motion** | [Recharts](https://recharts.org/), [@dnd-kit](https://dndkit.com/), `react-fast-marquee`, `tw-animate-css` |
+| **Auth** | JWT, Role-Based Access Control (RBAC) |
+| **Deployment** | Vercel |
 
 ## 📦 Getting Started
 
