@@ -35,8 +35,8 @@ K10 Football is the world's first validated football network, designed to connec
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/mohammad-anar/eddiericci-frontend.git
-   cd eddiericci-frontend
+   git clone https://github.com/pronoy656/K10-Football.git
+   cd K10-Football
    ```
 
 2. Install dependencies:
