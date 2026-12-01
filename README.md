@@ -1,28 +1,78 @@
-# K10 Football - AI-Powered Football Network
+# K10 Football — AI-Powered Football Network
 
-K10 Football is the world's first validated football network, designed to connect players, coaches, clubs, agents, and academies through verified achievements and AI-powered matching. Built with a modern, high-performance tech stack, it provides a seamless and data-driven experience for the global football ecosystem.
+![K10 Football Player Dashboard](docs/screenshots/player-dashboard.jpg)
+
+K10 Football is a validated football network that connects **players, coaches, clubs, agents, and academies** through verified achievements and AI-powered matching. Every role gets its own dashboard, analytics, and tools — built with a modern, high-performance frontend stack.
+
+🌐 **Live site:** https://k10-eta.vercel.app/
+
+---
+
+## 📊 Dashboards
+
+### ⚽ Player Dashboard
+
+![Player Dashboard](docs/screenshots/player-dashboard.jpg)
+
+- Profile header with rating, tier, current club, and contract info
+- Performance analytics: skill radar (Vision, Strength, Pace, Passing, Shooting, Dribbling) plus pass/shot/dribble accuracy
+- **My CV** builder with profile completion tracking, PDF download, and share-to-agent
+- Image & video galleries with views and likes
+- Game reports with coach ratings, clubs interested, and quick stats (profile views, likes, reports)
+
+### 🧑‍🏫 Coach Dashboard
+
+![Coach Dashboard](docs/screenshots/coach-dashboard.jpg)
+
+- Individual Coach / Club Coach mode toggle
+- Coach profile analysis radar (Tactics, Leadership, Communication, Adaptability, Discipline, Development)
+- Tournament stats: wins, matches, clean sheets, losses
+- CV with key accomplishments, major trophies, skills, and courses
+- Pending game reports to create, clubs interested, and coaching quick stats
+
+### 🏟️ Club Dashboard
+
+![Club Dashboard](docs/screenshots/club-dashboard.jpg)
+
+- Club overview with stat cards: players, coaches, liked CVs, profile shares
+- Analytics: players & coaches monitored over time, position interest distribution
+- Scouting board and CVs library for talent discovery
+- Coaches & players roster tables with status tracking
+- Recent activity feed (CV views, profile shares, scout views, roster updates) and built-in chat
+
+### 🛡️ Admin Dashboard
+
+![Admin Dashboard](docs/screenshots/admin-dashboard.jpg)
+
+- Platform overview: total users, monthly revenue, pending verifications, active subscriptions
+- User management for players, coaches, academies, agents, and clubs
+- Membership plans, membership grants, approvals, and payments
+- Revenue overview and membership growth analytics
+- Pending approvals queue and recent activity tracking
+
+---
 
 ## 🚀 Features
 
-- **Role-Based Dashboards**: Tailored experiences for Players, Coaches, Clubs, Agents, Academies, and Admins.
-- **Verified Achievements**: A secure system to track and validate footballing milestones.
-- **AI-Powered Matching**: Intelligent algorithms to connect talent with opportunities.
-- **Real-time Analytics**: Interactive charts and data visualizations using Recharts.
-- **Advanced Data Management**: High-performance tables with filtering and sorting via TanStack Table.
-- **Responsive & Modern UI**: Built with Radix UI primitives and Tailwind CSS 4 for a premium look and feel.
-- **Dark/Light Mode**: Full theme support with `next-themes`.
+- **Role-Based Dashboards** — tailored experiences for Players, Coaches, Clubs, Agents, Academies, and Admins
+- **Verified Achievements** — a secure system to track and validate footballing milestones
+- **AI-Powered Matching** — intelligent algorithms to connect talent with opportunities
+- **Real-time Analytics** — interactive charts and data visualizations using Recharts
+- **Advanced Data Management** — high-performance tables with filtering and sorting via TanStack Table
+- **Responsive & Modern UI** — built with Radix UI primitives and Tailwind CSS 4
+- **Dark/Light Mode** — full theme support with `next-themes`
 
 ## 🛠️ Tech Stack
 
-- **Framework**: [Next.js 16](https://nextjs.org/) (App Router)
-- **Language**: [TypeScript](https://www.typescriptlang.org/)
-- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/)
-- **UI Components**: [Radix UI](https://www.radix-ui.com/) & [Lucide React](https://lucide.dev/)
-- **State & Forms**: [React Hook Form](https://react-hook-form.com/) & [Zod](https://zod.dev/)
-- **Data Visualization**: [Recharts](https://recharts.org/)
-- **Tables**: [TanStack Table](https://tanstack.com/table/v8)
-- **Drag & Drop**: [@dnd-kit](https://dndkit.com/)
-- **Animations**: `react-fast-marquee`, `tw-animate-css`
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Styling:** [Tailwind CSS 4](https://tailwindcss.com/)
+- **UI Components:** [Radix UI](https://www.radix-ui.com/) & [Lucide React](https://lucide.dev/)
+- **State & Forms:** [React Hook Form](https://react-hook-form.com/) & [Zod](https://zod.dev/)
+- **Data Visualization:** [Recharts](https://recharts.org/)
+- **Tables:** [TanStack Table](https://tanstack.com/table/v8)
+- **Drag & Drop:** [@dnd-kit](https://dndkit.com/)
+- **Animations:** `react-fast-marquee`, `tw-animate-css`
 
 ## 📦 Getting Started
 
@@ -84,4 +134,3 @@ pnpm build
 ## 📄 License
 
 This project is private and proprietary.
-
